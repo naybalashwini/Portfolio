@@ -1,0 +1,97 @@
+
+/* Basic styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f9;
+    color: #333;
+    margin: 0;
+}
+
+/* Header */
+
+header {
+    background-color: #24476b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Sections */
+
+section {
+    background-color: white;
+    margin: 25px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 8px;
+}
+
+/* Headings */
+
+h2 {
+    color: #24476b;
+    border-bottom: 2px solid #24476b;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #355d83;
+}
+
+/* Links */
+
+a {
+    color: #245f91;
+}
+
+#about a {
+    display: inline-block;
+    background-color: #24476b;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #24476b;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+/* Mobile responsive design */
+
+@media screen and (max-width: 600px) {
+
+    section {
+        width: 90%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+}
